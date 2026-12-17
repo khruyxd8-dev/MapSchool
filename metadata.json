@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ โรงเรียนสาธิตมหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ (Interactive 3D School Map) สไตล์ Low-Poly สีสันสดใส พร้อมระบบกลางวัน-กลางคืนและป้ายชื่ออาคารภาษาไทย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
